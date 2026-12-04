@@ -3,5 +3,7 @@
 - tests/: Jasmine specs run with Karma
 
 ## Run tests
+```
 npm install
 npm test
+```
