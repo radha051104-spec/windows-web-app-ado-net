@@ -1,13 +1,3 @@
-# Student Portal (ADO.NET)
-ASP.NET Core Web API (ADO.NET) + SQL Server + AngularJS, with xUnit/Moq and Jasmine/Karma tests.
-
-## Run
-1. Run Database/SchoolAdoDb.sql in SSMS
-2. Open Backend/StudentPortal/StudentPortal.sln, run StudentPortal.Api with IIS Express
-3. Open http://localhost:5080
-
-Demo logins: teacher@school.com / Teacher@123 (full CRUD), student@school.com / Student@123 (read only)
-
-## Tests
-- Backend: Test Explorer (xUnit + Moq)
-- Frontend: npm install, then npm test in Frontend (Jasmine + Karma)
+# Database scripts
+- SchoolAdoDb.sql: creates the database and tables
+- PracticeQueries.sql: joins and subqueries
